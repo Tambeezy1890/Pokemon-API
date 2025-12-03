@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #4f46e5, #9333ea) no-repeat;
+  padding: 20px;
+  height: 100vh;
+  position: relative;
+}
+
+ul li {
+  list-style: none;
+}
+
+.card-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+}
+.card-container .card {
+  width: 40%;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 0 0 20px 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+.card-container .card img {
+  display: block;
+  width: 80px;
+  height: 80px;
+  object-fit: fill;
+  border-radius: 100px;
+  margin: 10px auto;
+}
+.card-container ul li {
+  border-bottom: 1px solid rgba(204, 204, 204, 0.4509803922);
+  line-height: 1.5;
+  margin-bottom: 2px;
+}
+
+@media (max-width: 490px) {
+  .card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+  }
+  .card-container .card {
+    width: 100%;
+    max-width: 150px;
+    margin: 0 auto;
+  }
+}
+@media (max-width: 360px) {
+  .card-container .card {
+    transform: scale(0.9);
+  }
+}
+@media (max-width: 316px) {
+  .card-container {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+  }
+  .card-container .card {
+    width: 100%;
+    max-width: 150px;
+    margin: 0 auto;
+  }
+}
+.search-bar {
+  width: 100%;
+  margin-bottom: 20px;
+}
+.search-bar input {
+  width: 70%;
+  font-size: 1.3rem;
+  border-radius: 10px;
+}
+.search-bar button {
+  width: 25%;
+  font-size: 1.3rem;
+  border: 1px solid rgba(0, 0, 0, 0.449);
+  background: rgba(110, 110, 114, 0.44);
+  transition: box-shadow 0.7s ease-in-out, transform 0.3s ease-in-out;
+  border-radius: 10px;
+}
+.search-bar button:hover {
+  box-shadow: 4px 4px 1px rgba(0, 0, 0, 0.424);
+  transform: scaleY(1.02);
+}
+.search-bar button:active {
+  transform: scale(0.7);
+  opacity: 0.9;
+}
+
+.sort button {
+  position: absolute;
+  bottom: 20px;
+  padding: 10px;
+  width: 40%;
+}
+.sort #sortName {
+  right: 20px;
+}
+
+/*# sourceMappingURL=main.css.map */
